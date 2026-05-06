@@ -58,11 +58,12 @@ Production use is possible but expect breaking changes between releases.
 <p align="center">
   <img src="https://www.docker.com/wp-content/uploads/2022/03/Moby-logo.png" width="100" />
 </p>
+
 ---
 
 <div align="center">
   <sub>
     Built with ❤️ by <a href="https://github.com/dbuettgen">@dbuettgen</a>
-    • Part of the <a href="https://github.com/tidefly-oss">tidefly-oss</a> project
+     - Part of the <a href="https://github.com/tidefly-oss">tidefly-oss</a> project
   </sub>
 </div>
