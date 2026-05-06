@@ -48,8 +48,21 @@ Production use is possible but expect breaking changes between releases.
 
 ---
 
+## 🤝 Support
+
+<p align="center">
+  <strong>? Docker Sponsored Open Source Program</strong><br/>
+  Huge thanks to Docker for supporting Tidefly with free infrastructure and tooling.
+</p>
+
+<p align="center">
+  <img src="https://www.docker.com/wp-content/uploads/2022/03/Moby-logo.png" width="100" />
+</p>
+---
+
 <div align="center">
-
-Built with ❤️ · [AGPLv3](https://github.com/tidefly-oss/tidefly-plane/blob/main/LICENSE) · [Report a vulnerability](https://github.com/tidefly-oss/tidefly-plane/security/advisories/new)
-
+  <sub>
+    Built with ❤️ by <a href="https://github.com/dbuettgen">@dbuettgen</a>
+    • Part of the <a href="https://github.com/tidefly-oss">tidefly-oss</a> project
+  </sub>
 </div>
