@@ -51,7 +51,7 @@ Production use is possible but expect breaking changes between releases.
 ## 🤝 Support
 
 <p align="center">
-  <strong>? Docker Sponsored Open Source Program</strong><br/>
+  Docker Sponsored Open Source Program</strong><br/>
   Huge thanks to Docker for supporting Tidefly with free infrastructure and tooling.
 </p>
 
